@@ -1,4 +1,3 @@
-
 # Competitive Analysis & Journey Map (Module 2)
 
 ## Responses
@@ -11,5 +10,4 @@ New drivers need guidance and discoverability.
 - **Core frustration, the exact moment the process feels most “broken”:** Drivers are compensating for Velocity's complexity and reliability issues by adopting manual workarounds and external tools. While these workarounds help them complete their immediate tasks, they create fragmented processes, reduce operational efficiency and limit our ability to gather meaningful feedback. This creates a vicious cycle of declining adoption, deteriorating product relevance and increased customer retention risk.
 - **The evidence, a specific quote or behavior from the research that proves this:** UXR-11 · Driver, 6 yrs
 "Every update adds a button. Nothing gets removed. The 'start route' I use 30 times a day is now buried under features I've never touched."
-- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** https://github.com/DinilPouloseIKEA/pm-final-project/blob/main/02-discovery/journey-map.md
-
+- **Your journey map, a shareable link, or the map file you committed (e.g. journey-map.html):** https://github.com/DinilPouloseIKEA/pm-final-project/blob/main/02-discovery/journey-map.html
