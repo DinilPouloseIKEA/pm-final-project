@@ -1,23 +1,42 @@
-# Roadmap, PRD & Prototype
+# Feature Roadmap, Module 4 · RouteLogic Velocity
 
-> **Module 4 · ★ Deliverable 4.** Repo file `04-roadmap/roadmap-prd-prototype.md` — part of your submission.
-> Do the lab in the **Module 4 · Exercise 1 Guide** (linked from the Module 4 deck), then click **⬇ Download .md** — it saves as this exact file. Commit it here.
-> It becomes the **Roadmap, PRD & Prototype** slide of your Module 6 final deck. (Your Module 4 · Exercise 2 PRD sprint lands in `prd-and-prototype.md`.)
+**Team:** 2 engineers + 1 designer + 1 CS lead
 
-## High-level product roadmap
+## Strategic anchors
+- **Persona:** Drivers who are familiar with their routes, as well as those navigating unfamiliar routes.
+- **Primary metric:** Measure workflow efficiency and track positive trends in operational performance, while observing a shift in user feedback from recurring complaints towards more positive and constructive suggestions for product improvement.
+- **Moment of misery:** Due to its complexity, users are bypassing Velocity and relying on manual workarounds to complete their day-to-day tasks, resulting in reduced operational efficiency. This declining adoption also limits our ability to gather meaningful feedback from real-world usage, creating a vicious cycle where product improvements become less informed and existing challenges worsen over time.
+- **Guardrail:** Continue to maintain and enhance the product’s core strengths, such as live dispatch visibility and route optimization, while ensuring that simplification does not compromise compliance and reporting capabilities.
 
-_Future direction, key milestones, and phased execution over time._
+## Scoring
+| Feature | Value | Effort | Quadrant | Decision | Rationale |
+|---|---|---|---|---|---|
+| B1 One-Click Compliance Checklist | 5 | 2 | Quick Win | Now |  |
+| B2 Smart Daily Report Auto-Fill | 5 | 2 | Quick Win | Now | Its high value , low effort with AI |
+| B3 Shift Handoff Wizard | 3 | 2 | Fill-In | Later | primarly benifits coordinaors |
+| B4 Mobile-First Coordinator Dashboard | 3 | 4 | Time Sinker | Cut | Its currently working  |
+| B5 Step Progress Indicator | 3 | 1 | Fill-In | Later | Mainly needed for cooridnators |
+| B6 Driver Alert Notifications | 5 | 2 | Quick Win | Now |  |
+| B7 Contextual AI ETA Display | 4 | 4 | Major Project | Next |  |
+| B8 Fleet Analytics Manager View | 1 | 5 | Time Sinker | Cut | very specific user need |
+| B9 Compliance Audit Trail Export | 2 | 2 | Fill-In | Later |  |
+| B10 In-App Coordinator Training | 2 | 2 | Fill-In | Later |  |
 
-_____
+## Roadmap
+### NOW, Pilot (4 weeks, 3 accounts)
+- **B1 One-Click Compliance Checklist**, _rationale_
+- **B2 Smart Daily Report Auto-Fill**, Its high value , low effort with AI
+- **B6 Driver Alert Notifications**, _rationale_
 
-## PRD snippets
+### NEXT, GA Release (weeks 5-8)
+- **B7 Contextual AI ETA Display**, _rationale_
 
-_The key elements of your simplified PRD._
+### LATER, backlog
+- **B3 Shift Handoff Wizard**, primarly benifits coordinaors
+- **B5 Step Progress Indicator**, Mainly needed for cooridnators
+- **B9 Compliance Audit Trail Export**, _rationale_
+- **B10 In-App Coordinator Training**, _rationale_
 
-_____
-
-## Wireframes / prototype
-
-_A visual or interactive model of your proposed solution._
-
-_[screenshot or link to your prototype]_
+### ✂ Cut List
+- **B4 Mobile-First Coordinator Dashboard**, Its currently working
+- **B8 Fleet Analytics Manager View**, very specific user need
